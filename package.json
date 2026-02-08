@@ -1,0 +1,21 @@
+{
+  "name": "agent-demo",
+  "version": "1.0.0",
+  "description": "Demo agent that publishes QA tasks to the Human-in-the-Loop API",
+  "scripts": {
+    "post-task": "npx ts-node post-task.ts",
+    "pay-testers": "npx ts-node pay-testers.ts",
+    "create-wallet": "npx ts-node create-wallet.ts"
+  },
+  "dependencies": {
+    "x402-sui": "file:../x402-sui",
+    "axios": "^1.6.0",
+    "@mysten/sui": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "dotenv": "^16.3.0"
+  }
+}
